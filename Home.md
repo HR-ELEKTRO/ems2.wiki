@@ -4,6 +4,10 @@ Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotec
 
 De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom!
 
+## Voor je begint: pas je browserinstellingen aan!
+
+Als je de pdf-documenten op deze wiki wilt openen in de browser in plaats van ze te downloaden, *en dat wil je*, dan moet je de browserinstellingen aanpassen, zie [https://hrelektrotechniek.bitbucket.io/pdf/](https://hrelektrotechniek.bitbucket.io/pdf/). **Doe dat nu meteen!**
+
 ## Cursushandleiding
 Hier komt de cursushandleiding te staan.
 
