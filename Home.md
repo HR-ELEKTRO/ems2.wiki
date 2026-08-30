@@ -9,7 +9,9 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 Als je de pdf-documenten op deze wiki wilt openen in de browser in plaats van ze te downloaden, *en dat wil je*, dan moet je de browserinstellingen aanpassen, zie [https://hrelektrotechniek.bitbucket.io/pdf/](https://hrelektrotechniek.bitbucket.io/pdf/). **Doe dat nu meteen!**
 
 ## Cursushandleiding
-Hier komt de cursushandleiding te staan.
+
+- [Cursushandleiding\_EMS2.pdf](Cursushandleiding/Cursushandleiding_EMS2.pdf) om dubbelzijdig af te drukken.
+- [Cursushandleiding\_EMS2\_ebook.pdf](Cursushandleiding/Cursushandleiding_EMS2_ebook.pdf) om online te bekijken.
 
 ## Planning en lesmateriaal
 
