@@ -1,6 +1,6 @@
 # VS Code installeren
 
-[Download](https://code.visualstudio.com/) en installer Visual Studio Code (VS Code). Accepteer de "License Agreement" en druk herhaadelijk op Next. Je kunt alle standaardinstellingen accepteren. 
+[Download](https://code.visualstudio.com/) en installeer Visual Studio Code (VS Code). Accepteer de "License Agreement" en druk herhaaldelijk op Next. Je kunt alle standaardinstellingen accepteren. 
 
 # MCUXpresso extensie installeren
 
