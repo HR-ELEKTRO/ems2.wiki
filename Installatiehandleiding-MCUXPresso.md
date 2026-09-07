@@ -6,7 +6,7 @@
 
 Open VS Code via het startmenu. 
 - Druk op "Continue without Signing In", selecteer jouw gewenste thema en kies "Get Started"
-- Druk op het extenties symbool, en zoek naar mcuxpresso, druk op install bij de "MCUXpresso for VS Code" extentie. Druk op "Trust Publishers & Install"
+- Druk op het extensies symbool, en zoek naar mcuxpresso, druk op install bij de "MCUXpresso for VS Code" extensie. Druk op "Trust Publishers & Install"
 
 ![MCUXpresso for VS Code-extensie zoeken en installeren](mcuxpresso-extensie-installeren.png)
 
