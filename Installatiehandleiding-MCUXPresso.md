@@ -33,7 +33,7 @@ Druk op install.
 
 Sluit VS Code, open het opnieuw. 
 
-Om te controleren of VSCode alles kan vinden: open een terminal met CTRL + ~ en type
+Om te controleren of VSCode alles kan vinden: open een terminal met CTRL + ~ en typ
 
 ``` 
 cmake --version
