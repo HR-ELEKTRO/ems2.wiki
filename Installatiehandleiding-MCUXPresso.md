@@ -16,7 +16,7 @@ Rechtsonderin verschijnt de vraag of je de Installer wilt downloaden. Druk op "D
 
 Nu willen we de installer openen. 
 - Misschien wordt gemeld dat een aantal programma's missen. Druk dan op "Open Installer"
-- of druk op het nieuwe X symbooltje aan de linker kan van VS Code, en klik daar op "Open MCUXpresso Installer".
+- of druk op het nieuwe X symbooltje aan de linker kant van VS Code, en klik daar op "Open MCUXpresso Installer".
 
 ![Melding over ontbrekende programma's voor MCUXpresso](mcuxpresso-ontbrekende-programmas.png)
 
