@@ -38,7 +38,9 @@ Hier komen enkele oefententamens te staan.
 
 ## Eindopdracht
 
-In de eindopdracht worden de leerdoelen die in de labs zijn behandeld getoetst. Deze eindopdracht wordt in week 5 beschikbaar gemaakt via BrightSpace.
+In de eindopdracht worden de leerdoelen die in de labs zijn behandeld getoetst. 
+Een overzicht van alle leerdoelen per lab kun je hier vinden: [Opdrachten_Leerdoelen.pdf](Opdrachten/Opdrachten_Leerdoelen.pdf).
+Deze eindopdracht wordt in week 5 beschikbaar gemaakt via BrightSpace.
 
 ### Screencast maken
 Voor het maken van een screencast voor de eindopdracht kun je de aanbevolen instellingen voor OBS Studio hier vinden: [OBS Screencast Instellingen](screencast.md).
