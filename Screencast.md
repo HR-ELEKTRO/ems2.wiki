@@ -10,9 +10,9 @@ Wanneer je OBS gebruikt zijn twee dingen handig om te doen. Mocht je een scherm 
 
 ![OBS Output Settings](obs_output_instellingen.png)
 
-## Opname instellingen
+## Opnameinstellingen
 ### bitrate
-Daarnaast is het handig om de bitrate van de opname aan te passen. Dit kun je doen onder de output instellingen. Een belangrijke instellingen voor een simpele screencast zonder snel bewegende beelden, is de 'rate control'. Stel deze in op VBR (Variable Bit Rate) en zet de 'Bitrate' op bijvoorbeeld 1000 Kbps. Dit zorgt ervoor dat de bestandsgrootte van de video kleiner blijft, terwijl de kwaliteit nog steeds goed is voor screencasts. 
+Daarnaast is het handig om de bitrate van de opname aan te passen. Dit kun je doen onder de output instellingen. Een belangrijke instelling voor een simpele screencast zonder snel bewegende beelden, is de 'rate control'. Stel deze in op VBR (Variable Bit Rate) en zet de 'Bitrate' op bijvoorbeeld 1000 Kbps. Dit zorgt ervoor dat de bestandsgrootte van de video kleiner blijft, terwijl de kwaliteit nog steeds goed is voor screencasts. 
 
 ### Video Encoder
 De 'Video Encoder' die je kunt gebruiken ligt een beetje aan je systeem. Maar hier kun je 'h264', 'hevc' of 'av1' kiezen, het liefst met GPU ondersteuning (intel: quicksync, nvidia: nvenc, amd: AMF). Hier is een voorbeeld van hoe de output instellingen eruit kunnen zien:
