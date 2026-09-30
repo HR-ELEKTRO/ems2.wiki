@@ -34,10 +34,6 @@ Als je de pdf-documenten op deze wiki wilt openen in de browser in plaats van ze
 *Dit zijn belangrijke opgaven om te zien of je de stof begrijpt, overige opgaven kun je natuurlijk ook mee oefenen.
 
 ## Tentamen
-- Tentamen studiejaar 2021 - 2022: [T1_2021_ELEEMS20_opgaven.pdf](Tentamens/T1_2021_ELEEMS20_opgaven.pdf).
-- Uitwerking tentamen studiejaar 2021 - 2022: [T1_2021_ELEEMS20_met_antwoorden.pdf](Tentamens/T1_2021_ELEEMS20_met_antwoorden.pdf).
-- Tentamen studiejaar 2022 - 2023: [T1_2022_ELEEMS20_opgaven.pdf](Tentamens/T1_2022_ELEEMS20_opgaven.pdf).
-- Uitwerking tentamen studiejaar 2022 - 2023: [T1_2022_ELEEMS20_met_antwoorden.pdf](Tentamens/T1_2022_ELEEMS20_met_antwoorden.pdf).
 - Tentamen studiejaar 2023 - 2024: [T1_2023_ELEEMS20_opgaven.pdf](Tentamens/T1_2023_ELEEMS20_opgaven.pdf).
 - Uitwerking tentamen studiejaar 2023 - 2024: [T1_2023_ELEEMS20_met_antwoorden.pdf](Tentamens/T1_2023_ELEEMS20_met_antwoorden.pdf).
 - Hertentamen studiejaar 2023 - 2024: [HT1_2023_ELEEMS20_opgaven.pdf](Tentamens/HT1_2023_ELEEMS20_opgaven.pdf).
