@@ -43,7 +43,7 @@ Als je de pdf-documenten op deze wiki wilt openen in de browser in plaats van ze
 
 In de eindopdracht worden de leerdoelen die in de labs zijn behandeld getoetst. 
 Een overzicht van alle leerdoelen per lab kun je hier vinden: [Opdrachten_Leerdoelen.pdf](Opdrachten/Opdrachten_Leerdoelen.pdf).
-Deze eindopdracht wordt in week 5 beschikbaar gemaakt via BrightSpace.
+Deze eindopdracht wordt in week 5 beschikbaar gemaakt via BrightSpace. Bruikbare videos staan op de [mediasite](https://mediasite.hro.nl/mediasite/MyMediasite/channels/e6e96dd859c74e4e8e0449e38a4e26315f).
 
 ### Screencast maken
 Voor het maken van een screencast voor de eindopdracht kun je de aanbevolen instellingen voor OBS Studio hier vinden: [OBS Screencast Instellingen](screencast.md).
